@@ -1,0 +1,68 @@
+version: '3.8'
+
+services:
+  # Frontend Service
+  frontend:
+    build: ./math-tutor-frontend
+    ports:
+      - "3000:80"
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000/api
+    depends_on:
+      - backend
+    networks:
+      - math-tutor-network
+
+  # Backend Service
+  backend:
+    build: ./math_tutor_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=True
+      - SECRET_KEY=your-secret-key-here
+      - DATABASE_URL=postgresql://postgres:password@db:5432/math_tutor
+      - OPENAI_API_KEY=your-openai-api-key
+      - WOLFRAM_APP_ID=your-wolfram-app-id
+    volumes:
+      - ./math_tutor_backend:/app
+      - media_volume:/app/media
+      - static_volume:/app/static
+    depends_on:
+      - db
+    networks:
+      - math-tutor-network
+
+  # Database Service
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=math_tutor
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - math-tutor-network
+
+  # Redis Service (for caching)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - math-tutor-network
+
+volumes:
+  postgres_data:
+  media_volume:
+  static_volume:
+
+networks:
+  math-tutor-network:
+    driver: bridge
+
+
+
+
+

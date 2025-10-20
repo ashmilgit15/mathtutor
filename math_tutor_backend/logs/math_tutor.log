@@ -1,0 +1,491 @@
+INFO 2025-10-15 06:27:55,907 autoreload 21076 25756 Watching for file changes with StatReloader
+INFO 2025-10-15 06:34:42,323 basehttp 21076 26328 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:34:42,339 basehttp 21076 1796 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:35:28,099 basehttp 21076 17468 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-15 06:35:47,713 basehttp 21076 17468 "POST /api/solve/ HTTP/1.1" 200 749
+INFO 2025-10-15 06:35:47,724 basehttp 21076 17468 "OPTIONS /api/graph/ HTTP/1.1" 200 0
+INFO 2025-10-15 06:35:47,737 basehttp 21076 17468 "POST /api/graph/ HTTP/1.1" 200 341
+INFO 2025-10-15 06:36:43,171 basehttp 21076 10208 "POST /api/solve/ HTTP/1.1" 200 696
+INFO 2025-10-15 06:39:36,807 autoreload 12296 22684 Watching for file changes with StatReloader
+INFO 2025-10-15 06:39:47,829 basehttp 12296 26572 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:39:47,866 basehttp 12296 16776 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:40:12,419 basehttp 12296 16776 "POST /api/solve/ HTTP/1.1" 200 696
+INFO 2025-10-15 06:41:58,466 autoreload 22572 26868 Watching for file changes with StatReloader
+INFO 2025-10-15 06:42:14,696 basehttp 22572 27244 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:42:14,926 basehttp 22572 5068 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:42:45,778 basehttp 22572 5068 "POST /api/solve/ HTTP/1.1" 200 696
+INFO 2025-10-15 06:44:04,846 basehttp 22572 22580 "POST /api/solve/ HTTP/1.1" 200 696
+INFO 2025-10-15 06:45:39,995 autoreload 7216 14664 Watching for file changes with StatReloader
+INFO 2025-10-15 06:46:00,695 basehttp 7216 6652 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:46:00,701 basehttp 7216 26968 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:46:23,174 basehttp 7216 26968 "POST /api/solve/ HTTP/1.1" 200 696
+INFO 2025-10-15 06:48:55,973 autoreload 18528 22244 Watching for file changes with StatReloader
+INFO 2025-10-15 06:49:47,389 basehttp 18528 27184 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:49:47,400 basehttp 18528 17016 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 06:50:01,408 basehttp 18528 17016 "POST /api/solve/ HTTP/1.1" 200 696
+INFO 2025-10-15 06:53:23,503 autoreload 18528 22244 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 06:53:26,801 autoreload 19400 19640 Watching for file changes with StatReloader
+INFO 2025-10-15 06:53:57,451 autoreload 19400 19640 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 06:54:00,550 autoreload 27552 22776 Watching for file changes with StatReloader
+INFO 2025-10-15 06:54:12,133 basehttp 27552 27360 "POST /api/solve/ HTTP/1.1" 200 571
+INFO 2025-10-15 06:54:22,990 basehttp 27552 27360 "POST /api/solve/ HTTP/1.1" 200 571
+INFO 2025-10-15 06:54:57,815 basehttp 27552 11792 "POST /api/solve/ HTTP/1.1" 200 571
+INFO 2025-10-15 06:55:19,751 basehttp 27552 20052 "POST /api/solve/ HTTP/1.1" 200 547
+INFO 2025-10-15 06:55:25,100 basehttp 27552 12044 "POST /api/solve/ HTTP/1.1" 200 762
+INFO 2025-10-15 06:55:59,390 autoreload 27552 22776 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 06:56:02,440 autoreload 13120 28124 Watching for file changes with StatReloader
+INFO 2025-10-15 06:56:14,952 autoreload 13120 28124 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 06:56:17,438 autoreload 27536 27460 Watching for file changes with StatReloader
+INFO 2025-10-15 06:56:42,208 basehttp 27536 22232 "POST /api/solve/ HTTP/1.1" 200 762
+INFO 2025-10-15 06:59:08,026 autoreload 27536 27460 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 06:59:11,010 autoreload 18740 13416 Watching for file changes with StatReloader
+INFO 2025-10-15 06:59:49,854 basehttp 18740 20052 "POST /api/solve/ HTTP/1.1" 200 762
+INFO 2025-10-15 07:00:03,900 autoreload 18740 13416 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 07:00:06,977 autoreload 3320 23732 Watching for file changes with StatReloader
+INFO 2025-10-15 07:00:34,115 basehttp 3320 20356 "POST /api/solve/ HTTP/1.1" 200 762
+INFO 2025-10-15 07:01:46,717 autoreload 3320 23732 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 07:01:48,729 autoreload 10908 26976 Watching for file changes with StatReloader
+INFO 2025-10-15 07:02:09,857 basehttp 10908 17764 "POST /api/solve/ HTTP/1.1" 200 673
+INFO 2025-10-15 07:03:08,180 basehttp 10908 27360 "POST /api/solve/ HTTP/1.1" 200 547
+INFO 2025-10-15 07:04:07,376 autoreload 10908 26976 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 07:04:08,572 autoreload 18072 6864 Watching for file changes with StatReloader
+INFO 2025-10-15 07:05:28,911 autoreload 22124 23012 Watching for file changes with StatReloader
+INFO 2025-10-15 07:05:54,852 basehttp 22124 13300 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 07:05:54,860 basehttp 22124 2064 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 07:06:21,275 basehttp 22124 2064 "POST /api/solve/ HTTP/1.1" 200 762
+INFO 2025-10-15 07:07:17,156 autoreload 22124 23012 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 07:07:19,390 autoreload 2976 25380 Watching for file changes with StatReloader
+INFO 2025-10-15 07:07:31,244 basehttp 2976 5796 "POST /api/solve/ HTTP/1.1" 200 555
+INFO 2025-10-15 07:08:01,437 basehttp 2976 23756 "POST /api/solve/ HTTP/1.1" 200 555
+INFO 2025-10-15 07:08:37,693 autoreload 2976 25380 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 07:08:39,287 autoreload 6592 20828 Watching for file changes with StatReloader
+INFO 2025-10-15 07:09:14,933 autoreload 12064 13380 Watching for file changes with StatReloader
+INFO 2025-10-15 07:09:20,977 basehttp 12064 23172 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 07:09:20,988 basehttp 12064 8 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 07:09:33,897 basehttp 12064 8 "POST /api/solve/ HTTP/1.1" 200 555
+INFO 2025-10-15 07:09:49,217 basehttp 12064 8 "POST /api/solve/ HTTP/1.1" 200 778
+INFO 2025-10-15 07:09:49,228 basehttp 12064 8 "POST /api/graph/ HTTP/1.1" 200 343
+INFO 2025-10-15 07:10:01,208 basehttp 12064 8 "POST /api/solve/ HTTP/1.1" 200 692
+INFO 2025-10-15 07:10:01,227 basehttp 12064 8 "POST /api/graph/ HTTP/1.1" 200 339
+INFO 2025-10-15 07:10:11,659 basehttp 12064 8 "POST /api/solve/ HTTP/1.1" 200 798
+INFO 2025-10-15 07:10:16,995 basehttp 12064 8 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 07:10:17,007 basehttp 12064 8 "POST /api/graph/ HTTP/1.1" 200 341
+INFO 2025-10-15 07:10:40,980 basehttp 12064 8 "POST /api/solve/ HTTP/1.1" 200 789
+INFO 2025-10-15 07:10:40,991 basehttp 12064 8 "POST /api/graph/ HTTP/1.1" 200 363
+INFO 2025-10-15 18:12:37,606 autoreload 9996 12536 Watching for file changes with StatReloader
+INFO 2025-10-15 18:13:40,648 basehttp 9996 12884 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 18:13:40,652 basehttp 9996 17160 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 18:13:48,752 basehttp 9996 17160 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-15 18:13:53,379 basehttp 9996 17160 "POST /api/solve/ HTTP/1.1" 200 635
+INFO 2025-10-15 18:13:53,382 basehttp 9996 17160 "OPTIONS /api/graph/ HTTP/1.1" 200 0
+INFO 2025-10-15 18:13:53,386 basehttp 9996 17160 "POST /api/graph/ HTTP/1.1" 200 339
+INFO 2025-10-15 18:19:56,536 basehttp 9996 13096 "POST /api/solve/ HTTP/1.1" 200 839
+INFO 2025-10-15 18:19:56,540 basehttp 9996 13096 "POST /api/graph/ HTTP/1.1" 200 363
+INFO 2025-10-15 18:40:23,007 autoreload 9996 12536 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 18:40:28,721 autoreload 19824 10404 Watching for file changes with StatReloader
+INFO 2025-10-15 18:41:02,285 autoreload 19824 10404 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 18:41:04,300 autoreload 17128 11224 Watching for file changes with StatReloader
+INFO 2025-10-15 18:41:16,486 autoreload 17128 11224 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 18:41:17,721 autoreload 7368 26160 Watching for file changes with StatReloader
+INFO 2025-10-15 18:41:35,287 autoreload 7368 26160 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 18:41:36,362 autoreload 10040 28084 Watching for file changes with StatReloader
+INFO 2025-10-15 18:41:49,080 autoreload 10040 28084 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 18:41:50,176 autoreload 21028 26436 Watching for file changes with StatReloader
+INFO 2025-10-15 18:42:06,411 autoreload 21028 26436 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 18:42:07,884 autoreload 19420 19588 Watching for file changes with StatReloader
+INFO 2025-10-15 18:42:16,316 autoreload 19420 19588 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\math_tutor_backend\settings.py changed, reloading.
+INFO 2025-10-15 18:42:17,770 autoreload 18688 12020 Watching for file changes with StatReloader
+INFO 2025-10-15 19:06:14,566 autoreload 18688 12020 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:06:17,603 autoreload 18452 24420 Watching for file changes with StatReloader
+INFO 2025-10-15 19:27:42,534 autoreload 18452 24420 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\math_tutor_backend\settings.py changed, reloading.
+INFO 2025-10-15 19:27:44,001 autoreload 6588 19260 Watching for file changes with StatReloader
+INFO 2025-10-15 19:28:23,005 autoreload 6588 19260 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:28:24,523 autoreload 20840 8280 Watching for file changes with StatReloader
+INFO 2025-10-15 19:28:33,489 autoreload 20840 8280 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:28:35,141 autoreload 26136 20000 Watching for file changes with StatReloader
+INFO 2025-10-15 19:28:45,898 autoreload 26136 20000 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:28:47,384 autoreload 9840 28492 Watching for file changes with StatReloader
+INFO 2025-10-15 19:29:08,145 autoreload 9840 28492 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:29:09,475 autoreload 26492 19880 Watching for file changes with StatReloader
+INFO 2025-10-15 19:29:24,386 autoreload 26492 19880 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:29:26,008 autoreload 24844 18816 Watching for file changes with StatReloader
+INFO 2025-10-15 19:29:41,999 autoreload 24844 18816 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\math_tutor_backend\settings.py changed, reloading.
+INFO 2025-10-15 19:29:43,972 autoreload 24072 13112 Watching for file changes with StatReloader
+WARNING 2025-10-15 19:30:46,836 log 24072 19720 Not Found: /api/health/
+WARNING 2025-10-15 19:30:46,837 basehttp 24072 19720 "GET /api/health/ HTTP/1.1" 404 4226
+WARNING 2025-10-15 19:31:37,155 log 24072 24872 Not Found: /api/health/
+WARNING 2025-10-15 19:31:37,157 basehttp 24072 24872 "GET /api/health/ HTTP/1.1" 404 4226
+INFO 2025-10-15 19:31:37,186 basehttp 24072 19528 "GET /api/sample-problems/ HTTP/1.1" 200 574
+WARNING 2025-10-15 19:31:37,221 log 24072 13596 Bad Request: /api/solve/
+WARNING 2025-10-15 19:31:37,223 basehttp 24072 13596 "POST /api/solve/ HTTP/1.1" 400 58
+INFO 2025-10-15 19:31:37,280 basehttp 24072 12904 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 19:32:34,529 basehttp 24072 20960 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 19:32:34,564 basehttp 24072 19296 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:32:34,747 basehttp 24072 17052 "POST /api/solve/ HTTP/1.1" 200 492
+INFO 2025-10-15 19:32:34,834 basehttp 24072 25224 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 19:32:58,122 basehttp 24072 15412 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 19:32:58,148 basehttp 24072 11000 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:32:58,243 basehttp 24072 22256 "POST /api/solve/ HTTP/1.1" 200 513
+INFO 2025-10-15 19:32:58,278 basehttp 24072 16332 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 19:33:20,163 basehttp 24072 4012 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 19:33:20,176 basehttp 24072 6896 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:33:20,241 basehttp 24072 24148 "POST /api/solve/ HTTP/1.1" 200 513
+INFO 2025-10-15 19:33:20,267 basehttp 24072 1984 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 19:34:09,827 basehttp 24072 15572 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 19:34:09,858 basehttp 24072 2896 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-15 19:34:12,084 basehttp 24072 1200 "POST /api/solve/ HTTP/1.1" 200 502
+INFO 2025-10-15 19:35:04,079 basehttp 24072 11788 "POST /api/solve/ HTTP/1.1" 200 492
+INFO 2025-10-15 19:35:26,835 autoreload 24072 13112 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:35:33,413 autoreload 5644 25680 Watching for file changes with StatReloader
+INFO 2025-10-15 19:35:46,113 basehttp 5644 11880 "POST /api/solve/ HTTP/1.1" 200 452
+INFO 2025-10-15 19:35:54,933 autoreload 5644 25680 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:36:02,395 autoreload 25624 23804 Watching for file changes with StatReloader
+INFO 2025-10-15 19:36:19,080 basehttp 25624 21688 "POST /api/solve/ HTTP/1.1" 200 452
+INFO 2025-10-15 19:36:35,643 basehttp 25624 17284 "POST /api/solve/ HTTP/1.1" 200 452
+INFO 2025-10-15 19:37:19,927 autoreload 25624 23804 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:37:25,920 autoreload 21160 5352 Watching for file changes with StatReloader
+INFO 2025-10-15 19:38:28,568 autoreload 21160 5352 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:38:32,294 autoreload 28336 11168 Watching for file changes with StatReloader
+INFO 2025-10-15 19:38:51,068 autoreload 28336 11168 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:38:53,856 autoreload 21636 19596 Watching for file changes with StatReloader
+INFO 2025-10-15 19:42:25,546 basehttp 21636 7732 "POST /api/solve/ HTTP/1.1" 200 553
+INFO 2025-10-15 19:42:47,658 basehttp 21636 15824 "POST /api/solve/ HTTP/1.1" 200 688
+WARNING 2025-10-15 19:43:15,854 log 21636 14200 Bad Request: /api/chat/
+WARNING 2025-10-15 19:43:15,855 basehttp 21636 14200 "POST /api/chat/ HTTP/1.1" 400 46
+INFO 2025-10-15 19:43:44,432 basehttp 21636 26432 "POST /api/chat/ HTTP/1.1" 200 273
+INFO 2025-10-15 19:43:54,516 basehttp 21636 12936 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 19:43:54,531 basehttp 21636 20768 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-15 19:43:59,619 basehttp 21636 26260 "POST /api/solve/ HTTP/1.1" 200 459
+INFO 2025-10-15 19:44:28,608 basehttp 21636 20616 "POST /api/solve/ HTTP/1.1" 200 560
+INFO 2025-10-15 19:44:28,647 basehttp 21636 1208 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 19:44:28,674 basehttp 21636 26220 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:45:46,788 autoreload 21636 19596 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\math_tutor_backend\settings.py changed, reloading.
+INFO 2025-10-15 19:45:47,578 autoreload 6920 15228 Watching for file changes with StatReloader
+INFO 2025-10-15 19:47:59,914 autoreload 11280 9512 Watching for file changes with StatReloader
+INFO 2025-10-15 19:49:04,539 basehttp 6920 11584 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:49:04,542 basehttp 6920 22868 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:49:11,441 basehttp 6920 22868 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-15 19:49:15,232 basehttp 6920 22868 "POST /api/solve/ HTTP/1.1" 200 491
+INFO 2025-10-15 19:49:59,167 autoreload 6920 15228 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:49:59,174 autoreload 11280 9512 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:50:00,597 autoreload 11692 9860 Watching for file changes with StatReloader
+INFO 2025-10-15 19:50:00,652 autoreload 5092 11128 Watching for file changes with StatReloader
+INFO 2025-10-15 19:50:27,423 autoreload 5092 11128 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:50:27,948 autoreload 11692 9860 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:50:29,323 autoreload 25468 13116 Watching for file changes with StatReloader
+INFO 2025-10-15 19:50:29,457 autoreload 23588 7320 Watching for file changes with StatReloader
+INFO 2025-10-15 19:51:20,502 basehttp 25468 9852 "POST /api/solve/ HTTP/1.1" 200 843
+INFO 2025-10-15 19:51:59,642 basehttp 25468 25500 "POST /api/solve/ HTTP/1.1" 200 843
+INFO 2025-10-15 19:52:05,692 basehttp 25468 25940 "POST /api/solve/ HTTP/1.1" 200 862
+INFO 2025-10-15 19:52:11,727 basehttp 25468 7912 "POST /api/solve/ HTTP/1.1" 200 878
+INFO 2025-10-15 19:52:17,372 basehttp 25468 12464 "POST /api/solve/ HTTP/1.1" 200 920
+INFO 2025-10-15 19:52:20,057 basehttp 25468 21880 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 19:52:23,309 basehttp 25468 25472 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 19:52:25,807 basehttp 25468 27220 "POST /api/solve/ HTTP/1.1" 200 466
+INFO 2025-10-15 19:52:28,501 basehttp 25468 8524 "POST /api/solve/ HTTP/1.1" 200 473
+INFO 2025-10-15 19:52:30,632 basehttp 25468 23444 "POST /api/chat/ HTTP/1.1" 200 263
+INFO 2025-10-15 19:52:33,514 basehttp 25468 24284 "POST /api/chat/ HTTP/1.1" 200 263
+INFO 2025-10-15 19:52:36,119 basehttp 25468 23888 "POST /api/chat/ HTTP/1.1" 200 264
+INFO 2025-10-15 19:52:39,319 basehttp 25468 27584 "POST /api/chat/ HTTP/1.1" 200 264
+INFO 2025-10-15 19:52:39,385 basehttp 25468 25668 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 19:52:39,653 basehttp 25468 9916 "POST /api/graph/ HTTP/1.1" 200 4062
+INFO 2025-10-15 19:52:39,691 basehttp 25468 8740 "POST /api/graph/ HTTP/1.1" 200 3973
+INFO 2025-10-15 19:52:39,732 basehttp 25468 15728 "POST /api/graph/ HTTP/1.1" 200 4052
+INFO 2025-10-15 19:55:08,513 autoreload 11576 4592 Watching for file changes with StatReloader
+INFO 2025-10-15 19:55:21,283 basehttp 25468 24244 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:55:21,288 basehttp 25468 28072 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 19:55:28,702 basehttp 25468 28072 "POST /api/solve/ HTTP/1.1" 200 843
+INFO 2025-10-15 19:55:44,315 basehttp 25468 28072 "POST /api/solve/ HTTP/1.1" 200 471
+INFO 2025-10-15 19:55:44,318 basehttp 25468 28072 "OPTIONS /api/graph/ HTTP/1.1" 200 0
+INFO 2025-10-15 19:55:44,325 basehttp 25468 28072 "POST /api/graph/ HTTP/1.1" 200 343
+INFO 2025-10-15 19:58:21,045 autoreload 11576 4592 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:58:21,058 autoreload 25468 13116 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:58:22,974 autoreload 5168 9996 Watching for file changes with StatReloader
+INFO 2025-10-15 19:58:23,138 autoreload 16428 23468 Watching for file changes with StatReloader
+INFO 2025-10-15 19:58:37,432 autoreload 5168 9996 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:58:37,617 autoreload 16428 23468 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:58:39,436 autoreload 18152 9140 Watching for file changes with StatReloader
+INFO 2025-10-15 19:58:39,551 autoreload 8136 26676 Watching for file changes with StatReloader
+INFO 2025-10-15 19:58:51,390 autoreload 18152 9140 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:58:51,465 autoreload 8136 26676 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 19:58:52,908 autoreload 17424 1232 Watching for file changes with StatReloader
+INFO 2025-10-15 19:58:52,971 autoreload 15868 27532 Watching for file changes with StatReloader
+INFO 2025-10-15 20:00:01,741 basehttp 17424 21392 "POST /api/solve/ HTTP/1.1" 200 610
+INFO 2025-10-15 20:00:07,678 basehttp 17424 13852 "POST /api/solve/ HTTP/1.1" 200 471
+INFO 2025-10-15 20:00:13,607 basehttp 17424 22648 "POST /api/solve/ HTTP/1.1" 200 469
+INFO 2025-10-15 20:00:16,034 basehttp 17424 256 "POST /api/solve/ HTTP/1.1" 200 466
+INFO 2025-10-15 20:00:21,998 basehttp 17424 22576 "POST /api/solve/ HTTP/1.1" 200 469
+INFO 2025-10-15 20:00:25,235 basehttp 17424 17464 "POST /api/solve/ HTTP/1.1" 200 843
+INFO 2025-10-15 20:00:28,273 basehttp 17424 26124 "POST /api/solve/ HTTP/1.1" 200 862
+INFO 2025-10-15 20:00:32,788 basehttp 17424 23808 "POST /api/solve/ HTTP/1.1" 200 878
+INFO 2025-10-15 20:00:38,284 basehttp 17424 13044 "POST /api/solve/ HTTP/1.1" 200 920
+INFO 2025-10-15 20:00:41,357 basehttp 17424 16664 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 20:00:44,187 basehttp 17424 27092 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 20:00:47,037 basehttp 17424 19596 "POST /api/solve/ HTTP/1.1" 200 470
+INFO 2025-10-15 20:00:49,821 basehttp 17424 25940 "POST /api/solve/ HTTP/1.1" 200 678
+INFO 2025-10-15 20:00:49,834 basehttp 17424 17756 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 20:00:49,846 basehttp 17424 10736 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:00:49,894 basehttp 17424 10096 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 20:00:49,936 basehttp 17424 7744 "POST /api/graph/ HTTP/1.1" 200 4062
+INFO 2025-10-15 20:00:49,992 basehttp 17424 20596 "POST /api/graph/ HTTP/1.1" 200 3973
+INFO 2025-10-15 20:00:52,685 basehttp 17424 21452 "POST /api/chat/ HTTP/1.1" 200 265
+INFO 2025-10-15 20:01:03,678 autoreload 17424 1232 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:01:04,031 autoreload 15868 27532 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:01:05,406 autoreload 20456 21048 Watching for file changes with StatReloader
+INFO 2025-10-15 20:01:05,918 autoreload 22468 19160 Watching for file changes with StatReloader
+INFO 2025-10-15 20:01:15,816 autoreload 20456 21048 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:01:15,845 autoreload 22468 19160 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:01:17,241 autoreload 8836 26220 Watching for file changes with StatReloader
+INFO 2025-10-15 20:01:17,306 autoreload 13208 11552 Watching for file changes with StatReloader
+INFO 2025-10-15 20:01:43,014 autoreload 8836 26220 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:01:43,477 autoreload 13208 11552 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:01:44,896 autoreload 3596 22944 Watching for file changes with StatReloader
+INFO 2025-10-15 20:01:45,215 autoreload 16796 21528 Watching for file changes with StatReloader
+INFO 2025-10-15 20:01:56,931 basehttp 3596 26928 "POST /api/solve/ HTTP/1.1" 200 855
+INFO 2025-10-15 20:01:59,947 basehttp 3596 20360 "POST /api/solve/ HTTP/1.1" 200 471
+INFO 2025-10-15 20:02:02,781 basehttp 3596 21020 "POST /api/solve/ HTTP/1.1" 200 469
+INFO 2025-10-15 20:02:05,261 basehttp 3596 26120 "POST /api/solve/ HTTP/1.1" 200 466
+INFO 2025-10-15 20:02:07,959 basehttp 3596 18112 "POST /api/solve/ HTTP/1.1" 200 469
+INFO 2025-10-15 20:02:11,350 basehttp 3596 23536 "POST /api/solve/ HTTP/1.1" 200 843
+INFO 2025-10-15 20:02:14,300 basehttp 3596 19968 "POST /api/solve/ HTTP/1.1" 200 862
+INFO 2025-10-15 20:02:18,657 basehttp 3596 11092 "POST /api/solve/ HTTP/1.1" 200 878
+INFO 2025-10-15 20:02:23,924 basehttp 3596 26792 "POST /api/solve/ HTTP/1.1" 200 920
+INFO 2025-10-15 20:02:26,801 basehttp 3596 15804 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 20:02:29,569 basehttp 3596 24044 "POST /api/solve/ HTTP/1.1" 200 688
+INFO 2025-10-15 20:02:32,607 basehttp 3596 15264 "POST /api/solve/ HTTP/1.1" 200 470
+INFO 2025-10-15 20:02:35,717 basehttp 3596 14552 "POST /api/solve/ HTTP/1.1" 200 678
+INFO 2025-10-15 20:02:35,730 basehttp 3596 13540 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 20:02:35,744 basehttp 3596 20796 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:02:35,801 basehttp 3596 15440 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 20:02:36,000 basehttp 3596 10688 "POST /api/graph/ HTTP/1.1" 200 4062
+INFO 2025-10-15 20:02:36,049 basehttp 3596 26120 "POST /api/graph/ HTTP/1.1" 200 3973
+INFO 2025-10-15 20:02:38,503 basehttp 3596 27584 "POST /api/chat/ HTTP/1.1" 200 265
+INFO 2025-10-15 20:03:31,680 autoreload 16796 21528 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:03:32,139 autoreload 3596 22944 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:03:33,503 autoreload 16996 5640 Watching for file changes with StatReloader
+INFO 2025-10-15 20:03:33,609 autoreload 12716 13748 Watching for file changes with StatReloader
+INFO 2025-10-15 20:03:39,783 autoreload 16996 5640 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:03:39,995 autoreload 12716 13748 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:03:41,855 autoreload 28328 22320 Watching for file changes with StatReloader
+INFO 2025-10-15 20:03:41,888 autoreload 27284 13044 Watching for file changes with StatReloader
+INFO 2025-10-15 20:04:47,893 autoreload 27284 13044 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:04:48,320 autoreload 28328 22320 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:04:49,746 autoreload 21104 4316 Watching for file changes with StatReloader
+INFO 2025-10-15 20:04:50,063 autoreload 2312 3596 Watching for file changes with StatReloader
+INFO 2025-10-15 20:04:59,444 autoreload 2312 3596 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:04:59,712 autoreload 21104 4316 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:05:01,299 autoreload 4808 21736 Watching for file changes with StatReloader
+INFO 2025-10-15 20:05:01,367 autoreload 26888 2604 Watching for file changes with StatReloader
+INFO 2025-10-15 20:05:18,620 autoreload 4808 21736 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:05:18,833 autoreload 26888 2604 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:05:20,406 autoreload 1464 21236 Watching for file changes with StatReloader
+INFO 2025-10-15 20:05:20,433 autoreload 27428 19000 Watching for file changes with StatReloader
+INFO 2025-10-15 20:05:41,622 basehttp 1464 13112 "POST /api/solve/ HTTP/1.1" 200 855
+INFO 2025-10-15 20:05:44,411 basehttp 1464 2604 "POST /api/solve/ HTTP/1.1" 200 916
+INFO 2025-10-15 20:05:46,873 basehttp 1464 21072 "POST /api/solve/ HTTP/1.1" 200 471
+INFO 2025-10-15 20:05:49,500 basehttp 1464 7688 "POST /api/solve/ HTTP/1.1" 200 867
+INFO 2025-10-15 20:05:52,182 basehttp 1464 24360 "POST /api/solve/ HTTP/1.1" 200 471
+INFO 2025-10-15 20:05:55,631 basehttp 1464 26928 "POST /api/solve/ HTTP/1.1" 200 845
+INFO 2025-10-15 20:05:58,827 basehttp 1464 5404 "POST /api/solve/ HTTP/1.1" 200 864
+INFO 2025-10-15 20:06:03,385 basehttp 1464 9876 "POST /api/solve/ HTTP/1.1" 200 880
+INFO 2025-10-15 20:06:08,648 basehttp 1464 13568 "POST /api/solve/ HTTP/1.1" 200 922
+INFO 2025-10-15 20:06:11,764 basehttp 1464 4776 "POST /api/solve/ HTTP/1.1" 200 690
+INFO 2025-10-15 20:06:15,189 basehttp 1464 5808 "POST /api/solve/ HTTP/1.1" 200 690
+INFO 2025-10-15 20:06:17,932 basehttp 1464 1200 "POST /api/solve/ HTTP/1.1" 200 472
+INFO 2025-10-15 20:06:21,130 basehttp 1464 5296 "POST /api/solve/ HTTP/1.1" 200 680
+INFO 2025-10-15 20:06:21,164 basehttp 1464 27884 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 20:06:21,195 basehttp 1464 27968 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:06:21,224 basehttp 1464 22088 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 20:06:21,265 basehttp 1464 9600 "POST /api/graph/ HTTP/1.1" 200 4062
+INFO 2025-10-15 20:06:21,331 basehttp 1464 14744 "POST /api/graph/ HTTP/1.1" 200 3973
+INFO 2025-10-15 20:06:24,426 basehttp 1464 14020 "POST /api/chat/ HTTP/1.1" 200 265
+INFO 2025-10-15 20:06:34,872 autoreload 1464 21236 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:06:35,467 autoreload 27428 19000 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:06:36,615 autoreload 3868 23024 Watching for file changes with StatReloader
+INFO 2025-10-15 20:06:36,816 autoreload 20680 9044 Watching for file changes with StatReloader
+INFO 2025-10-15 20:06:44,644 autoreload 3868 23024 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:06:44,823 autoreload 20680 9044 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:06:46,659 autoreload 7960 20632 Watching for file changes with StatReloader
+INFO 2025-10-15 20:06:46,689 autoreload 10180 16776 Watching for file changes with StatReloader
+INFO 2025-10-15 20:07:09,720 basehttp 7960 11980 "POST /api/solve/ HTTP/1.1" 200 857
+INFO 2025-10-15 20:07:12,421 basehttp 7960 18500 "POST /api/solve/ HTTP/1.1" 200 916
+INFO 2025-10-15 20:07:14,984 basehttp 7960 8588 "POST /api/solve/ HTTP/1.1" 200 884
+INFO 2025-10-15 20:07:17,550 basehttp 7960 9800 "POST /api/solve/ HTTP/1.1" 200 867
+INFO 2025-10-15 20:07:20,273 basehttp 7960 3084 "POST /api/solve/ HTTP/1.1" 200 878
+INFO 2025-10-15 20:07:23,732 basehttp 7960 4980 "POST /api/solve/ HTTP/1.1" 200 845
+INFO 2025-10-15 20:07:26,771 basehttp 7960 11576 "POST /api/solve/ HTTP/1.1" 200 864
+INFO 2025-10-15 20:07:31,235 basehttp 7960 11500 "POST /api/solve/ HTTP/1.1" 200 880
+INFO 2025-10-15 20:07:36,767 basehttp 7960 20868 "POST /api/solve/ HTTP/1.1" 200 922
+INFO 2025-10-15 20:07:39,878 basehttp 7960 20160 "POST /api/solve/ HTTP/1.1" 200 690
+INFO 2025-10-15 20:07:42,885 basehttp 7960 27056 "POST /api/solve/ HTTP/1.1" 200 690
+INFO 2025-10-15 20:07:45,929 basehttp 7960 21912 "POST /api/solve/ HTTP/1.1" 200 472
+INFO 2025-10-15 20:07:48,940 basehttp 7960 9916 "POST /api/solve/ HTTP/1.1" 200 680
+INFO 2025-10-15 20:07:48,967 basehttp 7960 10428 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 20:07:48,982 basehttp 7960 4788 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:07:49,036 basehttp 7960 15976 "POST /api/graph/ HTTP/1.1" 200 3892
+INFO 2025-10-15 20:07:49,099 basehttp 7960 27896 "POST /api/graph/ HTTP/1.1" 200 4062
+INFO 2025-10-15 20:07:49,177 basehttp 7960 25056 "POST /api/graph/ HTTP/1.1" 200 3973
+INFO 2025-10-15 20:07:52,134 basehttp 7960 17480 "POST /api/chat/ HTTP/1.1" 200 265
+INFO 2025-10-15 20:08:20,752 autoreload 7960 20632 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:08:21,475 autoreload 10180 16776 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:08:22,977 autoreload 2900 22748 Watching for file changes with StatReloader
+INFO 2025-10-15 20:08:23,026 autoreload 22220 20888 Watching for file changes with StatReloader
+INFO 2025-10-15 20:08:51,514 basehttp 2900 3000 "POST /api/chat/ HTTP/1.1" 200 271
+INFO 2025-10-15 20:09:52,730 basehttp 2900 4300 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:09:52,735 basehttp 2900 5368 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:09:59,913 basehttp 2900 5368 "POST /api/solve/ HTTP/1.1" 200 482
+INFO 2025-10-15 20:09:59,919 basehttp 2900 5368 "POST /api/graph/ HTTP/1.1" 200 365
+INFO 2025-10-15 20:11:45,922 autoreload 22220 20888 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:11:46,336 autoreload 2900 22748 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:11:47,765 autoreload 4592 5580 Watching for file changes with StatReloader
+INFO 2025-10-15 20:11:47,979 autoreload 27724 14880 Watching for file changes with StatReloader
+INFO 2025-10-15 20:12:06,883 autoreload 27724 14880 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:12:07,863 autoreload 4592 5580 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:12:09,000 autoreload 7468 20652 Watching for file changes with StatReloader
+INFO 2025-10-15 20:12:09,428 autoreload 27016 18684 Watching for file changes with StatReloader
+INFO 2025-10-15 20:12:29,173 basehttp 7468 11500 "POST /api/solve/ HTTP/1.1" 200 478
+INFO 2025-10-15 20:13:36,107 autoreload 27016 18684 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:13:36,307 autoreload 7468 20652 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:13:38,011 autoreload 27188 27344 Watching for file changes with StatReloader
+INFO 2025-10-15 20:13:38,224 autoreload 404 22340 Watching for file changes with StatReloader
+INFO 2025-10-15 20:14:09,754 autoreload 14016 25808 Watching for file changes with StatReloader
+INFO 2025-10-15 20:14:13,401 basehttp 27188 17172 "POST /api/solve/ HTTP/1.1" 200 987
+INFO 2025-10-15 20:15:01,830 basehttp 27188 26120 "POST /api/solve/ HTTP/1.1" 200 987
+INFO 2025-10-15 20:15:07,012 basehttp 27188 13300 "POST /api/solve/ HTTP/1.1" 200 963
+INFO 2025-10-15 20:15:11,173 basehttp 27188 19560 "POST /api/solve/ HTTP/1.1" 200 830
+INFO 2025-10-15 20:15:13,921 basehttp 27188 27284 "POST /api/solve/ HTTP/1.1" 200 597
+INFO 2025-10-15 20:15:17,372 basehttp 27188 16180 "POST /api/solve/ HTTP/1.1" 200 842
+INFO 2025-10-15 20:15:34,942 autoreload 14016 25808 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:15:34,943 autoreload 404 22340 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:15:34,956 autoreload 27188 27344 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 20:15:35,730 autoreload 1276 12504 Watching for file changes with StatReloader
+INFO 2025-10-15 20:15:35,735 autoreload 23336 15208 Watching for file changes with StatReloader
+INFO 2025-10-15 20:15:35,736 autoreload 9592 15780 Watching for file changes with StatReloader
+INFO 2025-10-15 20:16:28,555 basehttp 23336 9968 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:16:28,565 basehttp 23336 9968 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-15 20:17:03,717 basehttp 23336 9968 "POST /api/solve/ HTTP/1.1" 200 482
+INFO 2025-10-15 20:17:03,724 basehttp 23336 9968 "POST /api/graph/ HTTP/1.1" 200 365
+INFO 2025-10-15 20:24:36,651 autoreload 24824 5068 Watching for file changes with StatReloader
+INFO 2025-10-15 20:25:05,379 basehttp 24824 8576 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-15 20:25:29,512 basehttp 24824 27380 "POST /api/solve/ HTTP/1.1" 200 987
+INFO 2025-10-15 21:16:47,423 autoreload 24824 5068 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:16:49,404 autoreload 13796 21564 Watching for file changes with StatReloader
+INFO 2025-10-15 21:17:01,503 autoreload 13796 21564 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:17:03,193 autoreload 25072 5964 Watching for file changes with StatReloader
+INFO 2025-10-15 21:17:15,786 autoreload 25072 5964 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:17:16,925 autoreload 25496 19220 Watching for file changes with StatReloader
+INFO 2025-10-15 21:18:13,553 autoreload 9240 20260 Watching for file changes with StatReloader
+INFO 2025-10-15 21:19:55,071 autoreload 8104 11276 Watching for file changes with StatReloader
+INFO 2025-10-15 21:27:56,285 autoreload 25496 19220 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:27:56,903 autoreload 9240 20260 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:27:56,965 autoreload 27672 10636 Watching for file changes with StatReloader
+INFO 2025-10-15 21:27:57,495 autoreload 3420 29352 Watching for file changes with StatReloader
+INFO 2025-10-15 21:54:49,070 autoreload 27672 10636 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:54:49,915 autoreload 3420 29352 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-15 21:54:50,799 autoreload 25136 12820 Watching for file changes with StatReloader
+INFO 2025-10-15 21:54:51,306 autoreload 7880 19540 Watching for file changes with StatReloader
+INFO 2025-10-16 11:17:04,059 autoreload 17776 18148 Watching for file changes with StatReloader
+INFO 2025-10-16 11:20:12,869 autoreload 2868 23484 Watching for file changes with StatReloader
+INFO 2025-10-16 11:26:52,785 autoreload 17776 18148 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:26:53,565 autoreload 14944 18472 Watching for file changes with StatReloader
+INFO 2025-10-16 11:40:44,621 autoreload 19348 26480 Watching for file changes with StatReloader
+INFO 2025-10-16 11:45:15,254 autoreload 14944 18472 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:45:17,002 autoreload 19060 2884 Watching for file changes with StatReloader
+INFO 2025-10-16 11:45:35,287 autoreload 19060 2884 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:45:37,007 autoreload 18992 18616 Watching for file changes with StatReloader
+INFO 2025-10-16 11:45:48,994 basehttp 18992 18940 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-16 11:46:17,009 basehttp 18992 26152 "POST /api/chat/ HTTP/1.1" 200 282
+INFO 2025-10-16 11:46:20,510 basehttp 18992 20512 "POST /api/chat/ HTTP/1.1" 200 422
+INFO 2025-10-16 11:46:22,869 basehttp 18992 9720 "POST /api/chat/ HTTP/1.1" 200 417
+INFO 2025-10-16 11:46:34,545 basehttp 18992 14932 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-16 11:46:39,087 basehttp 18992 14932 "POST /api/solve/ HTTP/1.1" 200 504
+INFO 2025-10-16 11:46:42,906 autoreload 18992 18616 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:46:43,968 autoreload 4540 17384 Watching for file changes with StatReloader
+INFO 2025-10-16 11:46:49,538 basehttp 4540 24336 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-16 11:46:49,545 basehttp 4540 23880 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-16 11:46:56,730 basehttp 4540 23880 "POST /api/solve/ HTTP/1.1" 200 694
+INFO 2025-10-16 11:46:56,734 basehttp 4540 23880 "OPTIONS /api/graph/ HTTP/1.1" 200 0
+INFO 2025-10-16 11:46:56,737 basehttp 4540 23880 "POST /api/graph/ HTTP/1.1" 200 339
+INFO 2025-10-16 11:47:31,613 basehttp 4540 23880 "POST /api/solve/ HTTP/1.1" 200 473
+INFO 2025-10-16 11:47:31,620 basehttp 4540 23880 "POST /api/graph/ HTTP/1.1" 200 343
+INFO 2025-10-16 11:48:47,605 autoreload 4540 17384 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:48:49,400 autoreload 25068 25908 Watching for file changes with StatReloader
+INFO 2025-10-16 11:49:15,843 autoreload 25068 25908 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:49:18,125 autoreload 8528 21168 Watching for file changes with StatReloader
+INFO 2025-10-16 11:49:38,680 basehttp 8528 6184 "POST /api/solve/ HTTP/1.1" 200 797
+INFO 2025-10-16 11:49:48,555 autoreload 8528 21168 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:49:49,960 autoreload 20792 11984 Watching for file changes with StatReloader
+INFO 2025-10-16 11:50:09,714 basehttp 20792 5516 "POST /api/solve/ HTTP/1.1" 200 800
+INFO 2025-10-16 11:50:45,642 autoreload 20792 11984 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:50:47,508 autoreload 23380 15636 Watching for file changes with StatReloader
+INFO 2025-10-16 11:50:59,390 basehttp 23380 6148 "POST /api/solve/ HTTP/1.1" 200 800
+INFO 2025-10-16 11:51:06,711 autoreload 23380 15636 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:51:08,636 autoreload 12828 7736 Watching for file changes with StatReloader
+INFO 2025-10-16 11:51:17,871 basehttp 12828 26348 "POST /api/solve/ HTTP/1.1" 200 800
+INFO 2025-10-16 11:51:58,024 autoreload 12828 7736 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:51:59,720 autoreload 13996 8820 Watching for file changes with StatReloader
+INFO 2025-10-16 11:52:10,680 autoreload 26128 3836 Watching for file changes with StatReloader
+INFO 2025-10-16 11:52:46,296 autoreload 13996 8820 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:52:46,768 autoreload 26128 3836 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:52:47,432 autoreload 27544 17208 Watching for file changes with StatReloader
+INFO 2025-10-16 11:52:47,832 autoreload 28628 28624 Watching for file changes with StatReloader
+INFO 2025-10-16 11:53:09,414 autoreload 28628 28624 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:53:10,142 autoreload 27544 17208 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:53:10,580 autoreload 19248 24088 Watching for file changes with StatReloader
+INFO 2025-10-16 11:53:11,093 autoreload 16420 208 Watching for file changes with StatReloader
+INFO 2025-10-16 11:54:40,610 autoreload 19248 24088 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:54:40,898 autoreload 16420 208 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:54:42,556 autoreload 26852 10236 Watching for file changes with StatReloader
+INFO 2025-10-16 11:54:42,556 autoreload 19896 26636 Watching for file changes with StatReloader
+INFO 2025-10-16 11:55:21,041 autoreload 26852 10236 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:55:21,103 autoreload 19896 26636 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 11:55:21,897 autoreload 15224 19084 Watching for file changes with StatReloader
+INFO 2025-10-16 11:55:21,901 autoreload 26768 26056 Watching for file changes with StatReloader
+INFO 2025-10-16 17:00:39,615 autoreload 26768 26056 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 17:00:39,638 autoreload 15224 19084 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 17:00:40,423 autoreload 3940 4024 Watching for file changes with StatReloader
+INFO 2025-10-16 17:00:40,423 autoreload 14848 26312 Watching for file changes with StatReloader
+INFO 2025-10-16 17:00:59,938 autoreload 14848 26312 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 17:00:59,949 autoreload 3940 4024 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 17:01:00,476 autoreload 26900 10692 Watching for file changes with StatReloader
+INFO 2025-10-16 17:01:00,477 autoreload 23264 27424 Watching for file changes with StatReloader
+INFO 2025-10-16 17:05:29,643 autoreload 26900 10692 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 17:05:30,711 autoreload 29204 28300 Watching for file changes with StatReloader
+INFO 2025-10-16 19:49:39,163 autoreload 29204 28300 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 19:49:40,134 autoreload 11196 23776 Watching for file changes with StatReloader
+INFO 2025-10-16 19:50:28,097 autoreload 11196 23776 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 19:50:30,071 autoreload 25924 17920 Watching for file changes with StatReloader
+INFO 2025-10-16 19:51:09,171 autoreload 25924 17920 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 19:51:10,627 autoreload 5400 23548 Watching for file changes with StatReloader
+INFO 2025-10-16 19:51:33,864 autoreload 5400 23548 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 19:51:35,461 autoreload 8104 27064 Watching for file changes with StatReloader
+INFO 2025-10-16 19:52:53,921 basehttp 8104 400 "POST /api/solve/ HTTP/1.1" 200 763
+INFO 2025-10-16 19:53:19,313 autoreload 8104 27064 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-16 19:53:19,978 autoreload 25740 25512 Watching for file changes with StatReloader
+INFO 2025-10-17 17:29:00,660 autoreload 25240 13332 Watching for file changes with StatReloader
+INFO 2025-10-17 17:36:06,476 autoreload 12852 22964 Watching for file changes with StatReloader
+INFO 2025-10-17 17:36:42,213 basehttp 12852 23848 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-17 18:35:40,982 basehttp 12852 23848 - Broken pipe from ('127.0.0.1', 53027)
+INFO 2025-10-20 17:19:29,533 autoreload 30260 30264 Watching for file changes with StatReloader
+INFO 2025-10-20 17:38:51,434 basehttp 30260 35444 "GET /api/health-check/ HTTP/1.1" 200 58
+INFO 2025-10-20 17:42:01,475 basehttp 30260 53076 "POST /api/solve/ HTTP/1.1" 200 690
+INFO 2025-10-20 18:02:24,107 basehttp 30260 65216 "POST /api/chat/ HTTP/1.1" 200 426
+INFO 2025-10-20 18:55:46,581 autoreload 123068 131088 Watching for file changes with StatReloader
+INFO 2025-10-20 18:57:22,296 basehttp 30260 136680 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-20 18:57:22,302 basehttp 30260 139488 "GET /api/sample-problems/ HTTP/1.1" 200 574
+INFO 2025-10-20 18:57:27,113 basehttp 30260 102596 "OPTIONS /api/solve/ HTTP/1.1" 200 0
+INFO 2025-10-20 18:57:30,470 basehttp 30260 102596 "POST /api/solve/ HTTP/1.1" 200 582
+INFO 2025-10-20 18:58:10,220 basehttp 30260 147672 "POST /api/solve/ HTTP/1.1" 200 687
+INFO 2025-10-20 18:58:10,233 basehttp 30260 147672 "OPTIONS /api/graph/ HTTP/1.1" 200 0
+INFO 2025-10-20 18:58:10,239 basehttp 30260 147672 "POST /api/graph/ HTTP/1.1" 200 343
+INFO 2025-10-20 18:58:25,982 basehttp 30260 147672 "OPTIONS /api/chat/ HTTP/1.1" 200 0
+INFO 2025-10-20 18:58:27,763 basehttp 30260 147672 "POST /api/chat/ HTTP/1.1" 200 303
+INFO 2025-10-20 19:00:54,612 autoreload 123068 131088 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-20 19:00:55,048 autoreload 30260 30264 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-20 19:00:59,804 autoreload 147808 146988 Watching for file changes with StatReloader
+INFO 2025-10-20 19:01:00,440 autoreload 147708 148360 Watching for file changes with StatReloader
+INFO 2025-10-20 19:02:32,782 basehttp 147808 142352 "POST /api/solve/ HTTP/1.1" 200 677
+INFO 2025-10-20 19:02:47,839 autoreload 147808 146988 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-20 19:02:47,919 autoreload 147708 148360 C:\Users\Ashmil P\Desktop\maths\math_tutor_backend\solver\services.py changed, reloading.
+INFO 2025-10-20 19:02:51,650 autoreload 146716 148232 Watching for file changes with StatReloader
+INFO 2025-10-20 19:02:51,687 autoreload 136544 147940 Watching for file changes with StatReloader
